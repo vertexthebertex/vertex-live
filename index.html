@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertex Live</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>VERTEX <span>LIVE</span></h1>
+            <p class="subtitle">Your gateway to Vertex's streams.</p>
+        </header>
+
+        <section id="offline" class="offline">
+            <div class="status-dot offline-dot"></div>
+            <h2>Vertex is currently offline</h2>
+            <p>Check back when the next stream begins!</p>
+        </section>
+
+        <section id="live-content" hidden>
+            <div class="live-label">
+                <span class="status-dot"></span>
+                CURRENTLY STREAMING
+            </div>
+
+            <section class="info-card current">
+                <h2>🎮 Currently Playing On:</h2>
+                <p id="current-playing"></p>
+            </section>
+
+            <section class="info-card next">
+                <h2>🚀 Next Games:</h2>
+                <ul id="next-games"></ul>
+            </section>
+
+            <section class="info-card join">
+                <h2>💜 How to join:</h2>
+                <p id="how-to-join"></p>
+            </section>
+        </section>
+
+        <footer>
+            <p>VERTEX LIVE © 2026</p>
+            <p>Made for the Vertex community.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
