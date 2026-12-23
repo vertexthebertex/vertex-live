@@ -13,6 +13,7 @@ async function updateStream() {
         const content = await response.text();
         const data = {};
 
+        // Read the settings from stream.txt
         content.split(/\r?\n/).forEach(line => {
             const separator = line.indexOf("=");
 
@@ -24,6 +25,7 @@ async function updateStream() {
             data[key] = value;
         });
 
+        // Check stream status
         const isLive = data.STATUS === "LIVE";
 
         document.getElementById("offline").hidden = isLive;
@@ -31,6 +33,7 @@ async function updateStream() {
 
         if (!isLive) return;
 
+        // Account information
         const mainAccount = data.USERNAME || "Not specified";
         const altAccount = data.ALT_USERNAME || "Not specified";
 
@@ -39,18 +42,22 @@ async function updateStream() {
         const currentAccount =
             playingOn === "MAIN" ? mainAccount : altAccount;
 
-        const otherAccount =
-            playingOn === "MAIN" ? altAccount : mainAccount;
-
+        // Display currently selected account
         document.getElementById("current-playing").textContent =
             currentAccount;
 
-        document.getElementById("other-account").textContent =
-            otherAccount;
+        // Always show both accounts with their correct labels
+        document.getElementById("main-account").textContent =
+            mainAccount;
 
+        document.getElementById("alt-account").textContent =
+            altAccount;
+
+        // How to join
         document.getElementById("how-to-join").textContent =
             data.HOW_TO_JOIN || "Joining information coming soon.";
 
+        // Next games
         const gamesList = document.getElementById("next-games");
 
         gamesList.replaceChildren();
@@ -79,6 +86,8 @@ async function updateStream() {
     }
 }
 
+// Load stream information immediately
 updateStream();
 
+// Refresh every 10 seconds
 setInterval(updateStream, 10000);
