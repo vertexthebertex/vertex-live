@@ -31,13 +31,17 @@ async function updateStream() {
 
         if (!isLive) return;
 
-        document.getElementById("current-playing").textContent =
-            data.CURRENTLY_PLAYING || "Not specified";
+        document.getElementById("username").textContent =
+            data.USERNAME || "Not specified";
+
+        document.getElementById("alt-username").textContent =
+            data.ALT_USERNAME || "Not specified";
 
         document.getElementById("how-to-join").textContent =
             data.HOW_TO_JOIN || "Joining information coming soon.";
 
         const gamesList = document.getElementById("next-games");
+
         gamesList.replaceChildren();
 
         (data.NEXT_GAMES || "")
@@ -65,4 +69,5 @@ async function updateStream() {
 }
 
 updateStream();
+
 setInterval(updateStream, 10000);
