@@ -4,11 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090817">
     <title>Vertex Live</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <main class="container">
+
         <header>
             <h1>VERTEX <span>LIVE</span></h1>
             <p class="subtitle">Your gateway to Vertex's streams.</p>
@@ -21,6 +24,7 @@
         </section>
 
         <section id="live-content" hidden>
+
             <div class="live-label">
                 <span class="status-dot"></span>
                 CURRENTLY STREAMING
@@ -28,7 +32,13 @@
 
             <section class="info-card current">
                 <h2>🎮 Currently Playing On:</h2>
-                <p id="current-playing"></p>
+
+                <p id="username"></p>
+
+                <div class="alt-account">
+                    <span>ALT ACCOUNT</span>
+                    <p id="alt-username"></p>
+                </div>
             </section>
 
             <section class="info-card next">
@@ -40,14 +50,17 @@
                 <h2>💜 How to join:</h2>
                 <p id="how-to-join"></p>
             </section>
+
         </section>
 
         <footer>
             <p>VERTEX LIVE © 2026</p>
             <p>Made for the Vertex community.</p>
         </footer>
+
     </main>
 
     <script src="script.js"></script>
+
 </body>
 </html>
