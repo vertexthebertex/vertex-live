@@ -31,11 +31,22 @@ async function updateStream() {
 
         if (!isLive) return;
 
-        document.getElementById("username").textContent =
-            data.USERNAME || "Not specified";
+        const mainAccount = data.USERNAME || "Not specified";
+        const altAccount = data.ALT_USERNAME || "Not specified";
 
-        document.getElementById("alt-username").textContent =
-            data.ALT_USERNAME || "Not specified";
+        const playingOn = data.PLAYING_ON === "ALT" ? "ALT" : "MAIN";
+
+        const currentAccount =
+            playingOn === "MAIN" ? mainAccount : altAccount;
+
+        const otherAccount =
+            playingOn === "MAIN" ? altAccount : mainAccount;
+
+        document.getElementById("current-playing").textContent =
+            currentAccount;
+
+        document.getElementById("other-account").textContent =
+            otherAccount;
 
         document.getElementById("how-to-join").textContent =
             data.HOW_TO_JOIN || "Joining information coming soon.";
