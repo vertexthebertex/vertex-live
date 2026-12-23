@@ -4,3 +4,14 @@ USERNAME=Super8Mario4Plumbing
 ALT_USERNAME=VertexTheBertex
 NEXT_GAMES=DOGMA, Dandy's World
 HOW_TO_JOIN=Send a friend request to the account I'm playing on, wait for acceptance, and join!
+
+
+
+
+
+
+
+
+
+
+*hint  - make LIVE to go live, make OFFLINE if u not streaming*
