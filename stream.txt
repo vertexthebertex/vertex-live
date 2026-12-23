@@ -1,8 +1,8 @@
 STATUS=LIVE
-PLAYING_ON=MAIN
+PLAYING_ON=ALT
 USERNAME=Super8Mario4Plumbing
 ALT_USERNAME=VertexTheBertex
-NEXT_GAMES=DOGMA, Dandy's World
+NEXT_GAMES=Santa Security
 HOW_TO_JOIN=Send a friend request to the account I'm playing on, wait for acceptance, and join!
 
 
