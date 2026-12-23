@@ -1,5 +1,5 @@
 
-STATUS=OFFLINE
+STATUS=LIVE
 CURRENTLY_PLAYING=None
 NEXT_GAMES=None
 HOW_TO_JOIN=Send a friend request to me, wait for acceptance, and join the game!
