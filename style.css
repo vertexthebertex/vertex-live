@@ -6,7 +6,8 @@
 body {
     margin: 0;
     min-height: 100vh;
-    background: #090817;
+    background:
+        radial-gradient(ellipse at top, #211447 0%, #090817 65%);
     color: white;
     font-family: Arial, sans-serif;
     padding: 35px 18px;
@@ -32,6 +33,7 @@ header h1 {
 
 header h1 span {
     color: #45caff;
+    text-shadow: 0 0 20px #45caff;
 }
 
 .subtitle {
@@ -69,11 +71,19 @@ header h1 span {
     border-radius: 50%;
     margin-right: 8px;
     box-shadow: 0 0 12px #ff426d;
+    animation: pulse 1.5s infinite;
 }
 
 .offline-dot {
     background: #777;
     box-shadow: none;
+    animation: none;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: 0.4;
+    }
 }
 
 .info-card {
@@ -106,10 +116,32 @@ header h1 span {
     color: #51caff;
 }
 
-.current p {
+#username {
     color: #a8e8ff;
     font-size: 25px;
     font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.alt-account {
+    margin-top: 20px;
+    padding: 13px;
+    background: #211a3b;
+    border-radius: 12px;
+}
+
+.alt-account span {
+    color: #bd8aff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#alt-username {
+    color: #d8b9ff;
+    font-weight: bold;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
 }
 
 .next h2 {
@@ -122,6 +154,10 @@ header h1 span {
 
 .join h2 {
     color: #ff82c5;
+}
+
+.join p {
+    color: #ffd1e8;
 }
 
 footer {
