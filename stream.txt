@@ -1,4 +1,4 @@
-STATUS=ONLINE
+STATUS=LIVE
 USERNAME=Super8Mario4Plumbing
 ALT_USERNAME=VertexTheBertex
 NEXT_GAMES=DOGMA, Dandy's World
