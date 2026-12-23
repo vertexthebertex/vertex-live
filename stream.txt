@@ -1,5 +1,5 @@
-
-STATUS=LIVE
-CURRENTLY_PLAYING=None
-NEXT_GAMES=None
+STATUS=ONLINE
+USERNAME=Super8Mario4Plumbing
+ALT_USERNAME=VertexTheBertex
+NEXT_GAMES=DOGMA, Dandy's World
 HOW_TO_JOIN=Send a friend request to me, wait for acceptance, and join the game!
